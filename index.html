@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AniDex - AI Detector</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- ✅ Load TensorFlow FIRST -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.10.0/dist/tf.min.js"></script>
+
+  <!-- ✅ Load Teachable Machine AFTER TensorFlow -->
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+</head>
+
+<body>
+  <div class="container">
+    <h1>🌿 AniDex AI Detector</h1>
+    <p id="status">⏳ Loading model...</p>
+
+    <!-- Upload Image -->
+    <div class="card">
+      <h2>📂 Upload Image</h2>
+      <input type="file" id="imageUpload" accept="image/*" />
+    </div>
+
+    <!-- Camera Section -->
+    <div class="card">
+      <h2>📷 Camera</h2>
+      <button id="openCameraBtn">Open Camera</button>
+      <button id="closeCameraBtn" style="display:none;">Close Camera</button>
+
+      <div id="cameraBox" style="display:none;">
+        <video id="camera" autoplay playsinline width="300"></video>
+        <br />
+        <button id="captureBtn">Capture</button>
+      </div>
+    </div>
+
+    <!-- Preview Image -->
+    <div class="card">
+      <h2>🖼 Preview</h2>
+      <img id="previewImage" style="display:none;" width="300" />
+    </div>
+
+    <!-- Detect Button -->
+    <button id="detectBtn" class="detect-btn">🔍 Detect</button>
+
+    <!-- Results -->
+    <div class="card">
+      <h2>📌 Results</h2>
+      <div id="results"></div>
+    </div>
+  </div>
+
+  <!-- ✅ Load your script LAST -->
+  <script src="script.js"></script>
+</body>
+</html>

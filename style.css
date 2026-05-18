@@ -1,0 +1,181 @@
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #050b17, #0a1a2f);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Main Container */
+.container {
+  width: 100%;
+  max-width: 600px;
+  padding: 25px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #00ffcc;
+  margin-bottom: 15px;
+}
+
+#status {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+  color: #d6d6d6;
+}
+
+/* Card UI */
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 18px;
+  border-radius: 15px;
+  margin-bottom: 18px;
+  box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.3);
+}
+
+.card h2 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  color: #00ffcc;
+}
+
+/* Upload Input */
+input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  cursor: pointer;
+}
+
+/* Buttons */
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: 0.3s;
+  margin-top: 8px;
+}
+
+button:hover {
+  transform: scale(1.03);
+}
+
+/* Camera Buttons */
+#openCameraBtn {
+  background: #0077ff;
+  color: white;
+}
+
+#closeCameraBtn {
+  background: #ff3b3b;
+  color: white;
+}
+
+#captureBtn {
+  background: #ff9800;
+  color: white;
+}
+
+/* Detect Button */
+.detect-btn {
+  width: 100%;
+  background: #1ecb4f;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 14px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+  box-shadow: 0px 0px 15px rgba(30, 203, 79, 0.4);
+}
+
+.detect-btn:hover {
+  background: #16b241;
+}
+
+/* Preview Image */
+#previewImage {
+  width: 100%;
+  border-radius: 15px;
+  margin-top: 10px;
+  border: 2px solid rgba(0, 255, 204, 0.3);
+}
+
+/* Video */
+video {
+  width: 100%;
+  border-radius: 15px;
+  margin-top: 10px;
+  border: 2px solid rgba(0, 255, 204, 0.3);
+}
+
+/* Results */
+#results {
+  margin-top: 10px;
+}
+
+.result-item {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  border-left: 5px solid #00ffcc;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+}
+
+.result-item strong {
+  color: #ffcc00;
+  font-size: 1.05rem;
+}
+
+.result-item br {
+  margin-bottom: 5px;
+}
+
+.result-item span {
+  font-size: 0.9rem;
+  color: #dddddd;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .container {
+    padding: 18px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  button {
+    width: 100%;
+  }
+}
